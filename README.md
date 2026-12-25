@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐍 Python DSA Practice
+# 🐍 Python Codes.
 
 LeetCode solutions written in Python
 
