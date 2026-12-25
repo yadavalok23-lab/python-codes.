@@ -4,7 +4,7 @@
 
 LeetCode solutions written in Python
 
-## 📊 Tracker: `dsa_solutions`
+## 📊 Tracker: `Codes Uploaded Tracker `
 
 <!--TRACKER:START-->
 | 🔥 Current streak | 🏆 Longest streak | 📅 Commit days | 🗓 Active months | 📆 Days this month | 💻 Commits |
