@@ -1,16 +1,16 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**yadavalok23-lab/yadavalok23-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🐍 Python DSA Practice
 
-Here are some ideas to get you started:
+LeetCode solutions written in Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Tracker: `dsa_solutions`
+
+<!--TRACKER:START-->
+Run the workflow once to see your numbers.
+<!--TRACKER:END-->
+
+</div>
+
+## 📂 What's inside
+Each solution has its question number, name and method.
