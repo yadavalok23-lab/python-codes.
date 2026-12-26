@@ -16,5 +16,6 @@
 Each solution has its question number, name and method.
 
 CODE (1)___[sum of two numbers].
+
 CODE (2)__[subtraction of two number].
 
