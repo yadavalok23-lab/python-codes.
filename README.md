@@ -2,8 +2,6 @@
 
 # 🐍 Python Codes.
 
-LeetCode solutions written in Python
-
 ## 📊 Tracker: `Codes Uploaded Tracker `
 
 <!--TRACKER:START-->
