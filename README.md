@@ -14,3 +14,6 @@
 
 ## 📂 What's inside
 Each solution has its question number, name and method.
+
+1 [sum of two numbers].
+
