@@ -15,5 +15,6 @@
 ## 📂 What's inside
 Each solution has its question number, name and method.
 
-CODE (1)___[sum of two numbers].
+CODE (01)___[sum of two numbers].
+CODE (02)___[subtraction of two numbers].
 
