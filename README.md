@@ -7,7 +7,7 @@
 <!--TRACKER:START-->
 | 🔥 Current streak | 🏆 Longest streak | 📅 Commit days | 🗓 Active months | 📆 Days this month | 💻 Commits |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| 4 | 4 | 6 | 1 | 6 | 20 |
+| 0 | 4 | 6 | 1 | 6 | 20 |
 <!--TRACKER:END-->
 
 </div>
