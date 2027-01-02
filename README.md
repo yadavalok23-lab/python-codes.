@@ -19,3 +19,19 @@ CODE (1)___[sum of two numbers].
 
 CODE (2)__[subtraction of two number].
 
+CODE (3)_[divison of two numbers].
+
+code(4)_[ check even or odd ].
+
+code(5)_[ compound interest ].
+
+code(6)_[ fahrenheit degree to celsius degree conversion].
+
+code(7)_[ swapping of two numbers using third variable].
+
+code(8)_[ swapping of two numbers without using third variable].
+
+code(9)_[swapping of two numbers using XOR Gate].
+
+code(10)_[simple interest].
+
